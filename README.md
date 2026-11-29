@@ -1,8 +1,8 @@
 # Ember Clash — Fox vs Badger
 
-[![make.fun bounty](https://make.fun/badge/best-two-player-fighting-game-20261129-1200)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
-[![make.fun entry](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/entry)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
-[![make.fun repo](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/repo)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
+[![make.fun · best-two-player-fighting-game-20261129-1200](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/upinhuy/best-two-player-fighting-game-20261129-1200/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/upinhuy/best-two-player-fighting-game-20261129-1200/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
 
 An original two-player fighting game for the [make.fun bounty](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200) — **Kira the Ember Fox** vs **Bram the Stone Badger**, duelling at dusk in the Ember Arena. Best of 3 rounds, 60 seconds a round, with a CPU opponent for solo play.
 
